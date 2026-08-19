@@ -1,0 +1,4 @@
+# 日期计算（dsh-date-calc）bundle patch：作为 profile 的一层 patch，插入本插件的加载行。
+- insert:
+    - id: date-calc
+      name: 'dsh-date-calc'
